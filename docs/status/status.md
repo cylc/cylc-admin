@@ -682,15 +682,6 @@ the `branches.json` file to work out which cylc-flow branch to use.
 </tr>
 
 <tr>
-  <td><a href="https://github.com/metomi/rose/milestone/87?q=is%3Aopen">
-  <img src="https://img.shields.io/github/milestones/issues-open/metomi/rose/87" />
-</a></td>
-  <td><a href="https://github.com/metomi/rose/milestone/87?q=is%3Aclosed">
-  <img src="https://img.shields.io/github/milestones/issues-closed/metomi/rose/87" />
-</a></td>
-</tr>
-
-<tr>
   <td><a href="https://github.com/metomi/rose/milestone/65?q=is%3Aopen">
   <img src="https://img.shields.io/github/milestones/issues-open/metomi/rose/65" />
 </a></td>
@@ -705,15 +696,6 @@ the `branches.json` file to work out which cylc-flow branch to use.
 </a></td>
   <td><a href="https://github.com/metomi/rose/milestone/3?q=is%3Aclosed">
   <img src="https://img.shields.io/github/milestones/issues-closed/metomi/rose/3" />
-</a></td>
-</tr>
-
-<tr>
-  <td><a href="https://github.com/metomi/rose/milestone/114?q=is%3Aopen">
-  <img src="https://img.shields.io/github/milestones/issues-open/metomi/rose/114" />
-</a></td>
-  <td><a href="https://github.com/metomi/rose/milestone/114?q=is%3Aclosed">
-  <img src="https://img.shields.io/github/milestones/issues-closed/metomi/rose/114" />
 </a></td>
 </tr>
 
