@@ -600,6 +600,15 @@ the `branches.json` file to work out which cylc-flow branch to use.
 </tr>
 
 <tr>
+  <td><a href="https://github.com/cylc/cylc-uiserver/milestone/53?q=is%3Aopen">
+  <img src="https://img.shields.io/github/milestones/issues-open/cylc/cylc-uiserver/53" />
+</a></td>
+  <td><a href="https://github.com/cylc/cylc-uiserver/milestone/53?q=is%3Aclosed">
+  <img src="https://img.shields.io/github/milestones/issues-closed/cylc/cylc-uiserver/53" />
+</a></td>
+</tr>
+
+<tr>
   <td><a href="https://github.com/cylc/cylc-uiserver/milestone/8?q=is%3Aopen">
   <img src="https://img.shields.io/github/milestones/issues-open/cylc/cylc-uiserver/8" />
 </a></td>
