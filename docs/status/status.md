@@ -564,15 +564,6 @@ the `branches.json` file to work out which cylc-flow branch to use.
 <table style="margin-left:20px; margin-top:10px">
 
 <tr>
-  <td><a href="https://github.com/cylc/cylc-uiserver/milestone/39?q=is%3Aopen">
-  <img src="https://img.shields.io/github/milestones/issues-open/cylc/cylc-uiserver/39" />
-</a></td>
-  <td><a href="https://github.com/cylc/cylc-uiserver/milestone/39?q=is%3Aclosed">
-  <img src="https://img.shields.io/github/milestones/issues-closed/cylc/cylc-uiserver/39" />
-</a></td>
-</tr>
-
-<tr>
   <td><a href="https://github.com/cylc/cylc-uiserver/milestone/49?q=is%3Aopen">
   <img src="https://img.shields.io/github/milestones/issues-open/cylc/cylc-uiserver/49" />
 </a></td>
@@ -582,11 +573,11 @@ the `branches.json` file to work out which cylc-flow branch to use.
 </tr>
 
 <tr>
-  <td><a href="https://github.com/cylc/cylc-uiserver/milestone/51?q=is%3Aopen">
-  <img src="https://img.shields.io/github/milestones/issues-open/cylc/cylc-uiserver/51" />
+  <td><a href="https://github.com/cylc/cylc-uiserver/milestone/39?q=is%3Aopen">
+  <img src="https://img.shields.io/github/milestones/issues-open/cylc/cylc-uiserver/39" />
 </a></td>
-  <td><a href="https://github.com/cylc/cylc-uiserver/milestone/51?q=is%3Aclosed">
-  <img src="https://img.shields.io/github/milestones/issues-closed/cylc/cylc-uiserver/51" />
+  <td><a href="https://github.com/cylc/cylc-uiserver/milestone/39?q=is%3Aclosed">
+  <img src="https://img.shields.io/github/milestones/issues-closed/cylc/cylc-uiserver/39" />
 </a></td>
 </tr>
 
@@ -596,6 +587,15 @@ the `branches.json` file to work out which cylc-flow branch to use.
 </a></td>
   <td><a href="https://github.com/cylc/cylc-uiserver/milestone/53?q=is%3Aclosed">
   <img src="https://img.shields.io/github/milestones/issues-closed/cylc/cylc-uiserver/53" />
+</a></td>
+</tr>
+
+<tr>
+  <td><a href="https://github.com/cylc/cylc-uiserver/milestone/54?q=is%3Aopen">
+  <img src="https://img.shields.io/github/milestones/issues-open/cylc/cylc-uiserver/54" />
+</a></td>
+  <td><a href="https://github.com/cylc/cylc-uiserver/milestone/54?q=is%3Aclosed">
+  <img src="https://img.shields.io/github/milestones/issues-closed/cylc/cylc-uiserver/54" />
 </a></td>
 </tr>
 
