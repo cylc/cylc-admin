@@ -41,7 +41,7 @@ urgent need to re-engineer Cylc to future proof our investment in workflow
 orchestration.
 
 The new [Cylc 8 architecture](cylc-8-architecture.md) was agreed during the
-[December 2018 Cylc workshop](dec-workshop-repord.md) at BOM. Much has been
+[December 2018 Cylc workshop](dec-workshop-report.md) at BOM. Much has been
 achieved since then despite some unexpected resourcing issues (staff turnover
 etc.). At this point the back-end workflow engine and CLI have been migrated to
 Python 3, and the major components Cylc 8 and the connections between them
