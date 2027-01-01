@@ -46,7 +46,7 @@ jobs:
 
       - name: Meta release info
         id: set-meta-releases
-        uses: cylc/release-actions/set-meta-releases@v1
+        uses: cylc/release-actions/set-meta-releases@v2
         with:
           branches-file: docs/status/branches.json
 
@@ -76,7 +76,7 @@ jobs:
             bash
 
       - name: install libs
-        uses: cylc/release-actions/install-cylc-components@v1
+        uses: cylc/release-actions/install-cylc-components@v2
         with:
           meta_release: ${{ matrix.meta-release }}
           cylc_flow: true
