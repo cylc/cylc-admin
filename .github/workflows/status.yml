@@ -51,7 +51,7 @@ jobs:
         run: python build branches.json template.md.jinja2 status.md
 
       - name: configure git
-        uses: cylc/release-actions/configure-git@v1
+        uses: cylc/release-actions/configure-git@v2
 
       - name: push changes
         run: |
